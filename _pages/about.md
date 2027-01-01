@@ -11,7 +11,7 @@ I am a PhD scholar in the
 [Department of Artificial Intelligence](https://ai.iith.ac.in/)
 at [IIT Hyderabad](https://www.iith.ac.in/),
 working under
-[Dr. P. N. Karthik](https://iith.ac.in/ai/pnkarthik/)
+[Dr. P. N. Karthik](https://karthikpn.com/)
 and [Dr. Easwar Subramanian](https://www.linkedin.com/in/easwar-subramanian/). My academic training is in Mathematics and Data Science, and I am interested in the theoretical foundations of learning algorithms and their applications to multi-agent systems and adaptive decision-making.
 
 My research interests broadly lie at the intersection of **Reinforcement Learning, Multi-Agent Systems, Mean Field Games, and Multi-Armed Bandits**. I am particularly interested in understanding the mathematical principles underlying learning, optimization, and decision-making in complex and interactive environments.
