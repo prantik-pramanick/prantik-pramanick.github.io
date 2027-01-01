@@ -1,4 +1,3 @@
-
 ---
 title: "Teaching Assistant - Reinforcement Learning"
 collection: teaching
