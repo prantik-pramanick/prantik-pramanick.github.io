@@ -34,7 +34,7 @@ Indian Institute of Technology Hyderabad
 *PhD in Artificial Intelligence* | July 2025 – Present  
 Hyderabad, India
 
-*Supervisors: [Dr. P. N. Karthik](https://iith.ac.in/ai/pnkarthik/)
+*Supervisors: [Dr. P. N. Karthik](https://karthikpn.com/)
 and [Dr. Easwar Subramanian](https://www.linkedin.com/in/easwar-subramanian/)*
 
 **[Indian Institute of Science Education and Research (IISER), Tirupati](https://iisertirupati.ac.in)**  
@@ -53,7 +53,7 @@ Pune, India
 **Department of Artificial Intelligence, IIT Hyderabad**  
 *December 2025 – Present*
 
-*Supervisors: [Dr. P. N. Karthik](https://iith.ac.in/ai/pnkarthik/)
+*Supervisors: [Dr. P. N. Karthik](https://karthikpn.com/)
 and [Dr. Easwar Subramanian](https://www.linkedin.com/in/easwar-subramanian/)*
 
 Research topic: Multi-Agent Learning and Mean Field Games.
