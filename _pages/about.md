@@ -11,6 +11,10 @@ I am a PhD Scholar in the **Department of Artificial Intelligence at the Indian 
 
 My research interests broadly lie at the intersection of **Reinforcement Learning, Multi-Agent Systems, Mean Field Games, and Multi-Armed Bandits**. I am particularly interested in understanding the mathematical principles underlying learning, optimization, and decision-making in complex and interactive environments.
 
+My research is conducted under the supervision of
+[Dr. P. N. Karthik](https://iith.ac.in/ai/pnkarthik/)
+and [Dr. Easwar Subramanian](https://www.linkedin.com/in/easwar-subramanian/).
+
 ## Research Interests
 
 - **Reinforcement Learning:** Foundations of sequential decision-making, learning algorithms, and value function methods.
