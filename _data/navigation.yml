@@ -15,11 +15,7 @@ main:
     url: /research/
   - title: "Notes"
     url: /notes/
-  - title: "Publications"
-    url: /publications/
   - title: "Teaching"
     url: /teaching/
   - title: "CV"
     url: /cv/
-  - title: "Blog"
-    url: /year-archive/
