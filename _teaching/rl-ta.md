@@ -3,7 +3,6 @@
 title: "Teaching Assistant - Reinforcement Learning"
 collection: teaching
 type: "Teaching Assistantship"
-permalink: /teaching/rl-ta
 venue: "Indian Institute of Technology Hyderabad"
 date: 2026-01-01
 location: "Hyderabad, India"
