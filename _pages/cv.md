@@ -30,19 +30,20 @@ Indian Institute of Technology Hyderabad
 
 ## Education
 
-**Indian Institute of Technology Hyderabad**  
+**[Indian Institute of Technology Hyderabad](https://iith.ac.in)**  
 *PhD in Artificial Intelligence* | July 2025 – Present  
 Hyderabad, India
 
-Supervisors: Dr. P. N. Karthik and Dr. Easwar Subramanian
+*Supervisors: [Dr. P. N. Karthik](https://iith.ac.in/ai/pnkarthik/)
+and [Dr. Easwar Subramanian](https://www.linkedin.com/in/easwar-subramanian/)*
 
-**Indian Institute of Science Education and Research (IISER), Tirupati**  
+**[Indian Institute of Science Education and Research (IISER), Tirupati](https://iisertirupati.ac.in)**  
 *Professional Master's Programme in Data Science and Artificial Intelligence* | August 2024 – July 2025  
 Tirupati, India
 
 CGPA: 9.3/10
 
-**Indian Institute of Science Education and Research (IISER), Pune**  
+**[Indian Institute of Science Education and Research (IISER), Pune](https://iiserpune.ac.in)**  
 *BS-MS Dual Degree in Mathematics* | August 2018 – May 2023  
 Pune, India
 
@@ -52,7 +53,8 @@ Pune, India
 **Department of Artificial Intelligence, IIT Hyderabad**  
 *December 2025 – Present*
 
-Supervisors: Dr. P. N. Karthik and Dr. Easwar Subramanian
+*Supervisors: [Dr. P. N. Karthik](https://iith.ac.in/ai/pnkarthik/)
+and [Dr. Easwar Subramanian](https://www.linkedin.com/in/easwar-subramanian/)*
 
 Research topic: Multi-Agent Learning and Mean Field Games.
 
